@@ -39,7 +39,7 @@ password 请联系管理员获取
 ## 申请认证
 返回申请证书的界面，点击第三项: **Verify _acme-challenge.test.antiycloud.com** 完成认证。注意：一般由于TTL最小值的原因解析不能立即生效，请等待解析生效。
 申请成功如下：
-
+![](https://github.com/schangwei/https-cert-free/blob/master/04.png)
 
 ## 下载证书
 点击下载证书，将证书设置到你的服务器上
