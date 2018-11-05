@@ -39,7 +39,14 @@ password 请联系管理员获取
 ## 申请认证
 返回申请证书的界面，点击第三项: **Verify _acme-challenge.test.antiycloud.com** 完成认证。注意：一般由于TTL最小值的原因解析不能立即生效，请等待解析生效。
 申请成功如下：
-![](https://github.com/schangwei/https-cert-free/blob/master/04.png)
+
+`TXT Record(s) Found. Make sure the value matches the value specified by the instruction for with the domain hostname: `
+
+`HOST: _acme-challenge.test.antiycloud.com`
+`WARNING - TTL is not 1 Second. Change the TTL to 1 second. Contact your DNS provider if unsure. If you cannot set the TTL to 1 second you must wait the TTL before the the records will get updated. For example if the TTL is set to 300 you must wait 300 seconds before the records will change to be able to verify. If you update the TTL now you will have to wait the previous TTL until the new TTL shows up.`
+
+`TTL: 5`
+`TXT: QnHolcvkLTEMl5-IBwwa3x5qawe_NroDtuCPFQkYQeo`
 
 ## 下载证书
 点击下载证书，将证书设置到你的服务器上
