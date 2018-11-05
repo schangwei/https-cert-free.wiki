@@ -4,7 +4,10 @@
 * https://gethttpsforfree.com
 * https://www.sslforfree.com
 
-本篇将以**www.sslforfree.com**申请为例
+本篇将以www.sslforfree.com申请为例
+1. 填写需要申请的域名，如有多个请以空格分开
+
+
 
 
 
